@@ -1,0 +1,17 @@
+[
+  {
+    "subject": "Cal Hacks – Venue & Check-in",
+    "labels": ["inbox", "event"],
+    "messages": [
+      {
+        "msg_ext_id": "m-001a",
+        "from": { "email": "org@calhacks.io", "name": "Cal Hacks" },
+        "to":   [{ "email": "you@example.com", "name": "You" }],
+        "date": "2025-10-24T17:00:00Z",
+        "plain_text": "Check-in at the Palace of Fine Arts, 3301 Lyon St, San Francisco. Opening at 10:00 AM.",
+        "labels": ["inbox", "event"],
+        "is_read": false
+      }
+    ]
+  }
+]

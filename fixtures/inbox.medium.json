@@ -1,0 +1,94 @@
+[
+  {
+    "subject": "Hackathon Logistics & Venue Details",
+    "labels": ["inbox", "event"],
+    "messages": [
+      {
+        "msg_ext_id": "m-2001",
+        "from": { "email": "team@calhacks.io", "name": "Cal Hacks Team" },
+        "to":   [{ "email": "you@example.com", "name": "You" }],
+        "cc":   [{ "email": "info@calhacks.io", "name": "Info" }],
+        "date": "2025-10-24T18:30:00Z",
+        "plain_text": "Welcome! Check-in at Palace of Fine Arts (3301 Lyon St). Badge pickup 10:00 AM. Bring ID.",
+        "labels": ["inbox", "event"],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-2002",
+        "from": { "email": "you@example.com", "name": "You" },
+        "to":   [{ "email": "team@calhacks.io", "name": "Cal Hacks Team" }],
+        "date": "2025-10-24T19:10:00Z",
+        "plain_text": "Got it, thanks! Quick Q: is there parking nearby?",
+        "labels": ["inbox", "event"],
+        "is_read": true,
+        "in_reply_to": "m-2001",
+        "references": ["m-2001"]
+      }
+    ]
+  },
+  {
+    "subject": "Project: Voice Briefing for Inbox",
+    "labels": ["inbox", "work"],
+    "messages": [
+      {
+        "msg_ext_id": "m-3001",
+        "from": { "email": "boss@acme.com", "name": "Boss" },
+        "to":   [{ "email": "you@example.com", "name": "You" }],
+        "cc":   [{ "email": "pm@acme.com", "name": "PM" }],
+        "date": "2025-10-23T17:00:00Z",
+        "plain_text": "Please prepare a 3-slide summary of the email assistant. Need by 2pm Friday.",
+        "labels": ["inbox", "work"],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-3002",
+        "from": { "email": "you@example.com", "name": "You" },
+        "to":   [{ "email": "boss@acme.com", "name": "Boss" }],
+        "date": "2025-10-24T09:15:00Z",
+        "plain_text": "Draft slides attached. Highlights: speed via Groq, semantic search via Chroma, citations.",
+        "labels": ["inbox", "work"],
+        "is_read": true,
+        "in_reply_to": "m-3001",
+        "references": ["m-3001"]
+      }
+    ]
+  },
+  {
+    "subject": "ACME Corp — Follow up on deck",
+    "labels": ["inbox", "work"],
+    "messages": [
+      {
+        "msg_ext_id": "m-4001",
+        "from": { "email": "pm@acme.com", "name": "PM" },
+        "to":   [{ "email": "you@example.com", "name": "You" }],
+        "bcc":  [{ "email": "boss@acme.com", "name": "Boss" }],
+        "date": "2025-10-22T22:05:00Z",
+        "plain_text": "Great progress. Can you add a section on thread summaries and unread triage?",
+        "labels": ["inbox", "work"],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-4002",
+        "from": { "email": "you@example.com", "name": "You" },
+        "to":   [{ "email": "pm@acme.com", "name": "PM" }],
+        "date": "2025-10-23T07:40:00Z",
+        "plain_text": "Added thread summaries. Also included entity extraction for venues like Palace of Fine Arts.",
+        "labels": ["inbox", "work"],
+        "is_read": true,
+        "in_reply_to": "m-4001",
+        "references": ["m-4001"]
+      },
+      {
+        "msg_ext_id": "m-4003",
+        "from": { "email": "pm@acme.com", "name": "PM" },
+        "to":   [{ "email": "you@example.com", "name": "You" }],
+        "date": "2025-10-24T20:25:00Z",
+        "plain_text": "Looks good. Final review at 1:30pm today in Building A, room 3.",
+        "labels": ["inbox", "work"],
+        "is_read": false,
+        "in_reply_to": "m-4002",
+        "references": ["m-4001","m-4002"]
+      }
+    ]
+  }
+]

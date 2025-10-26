@@ -1,0 +1,1106 @@
+[
+  {
+    "subject": "Building Maintenance Notice - Tuesday 10/28",
+    "labels": [
+      "inbox",
+      "housing"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1021",
+        "from": {
+          "email": "ditkovich@queensrent.com",
+          "name": "Mr. Ditkovich"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-27T11:00:00Z",
+        "plain_text": "No. This is not my responsibility.\n\nI am your landlord, not your secretary. You signed the lease agreement. You must be present during the maintenance window from 10:00 AM to 12:00 PM tomorrow, October 28.\n\nIf the plumber cannot enter because you are not there, you will be charged the $75 rescheduling fee. I have other buildings. Do not ask me to hold key again. This is final.",
+        "labels": [
+          "inbox",
+          "housing"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1012",
+        "references": [
+          "m-1011",
+          "m-1012"
+        ]
+      },
+      {
+        "msg_ext_id": "m-1022",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "ditkovich@queensrent.com",
+            "name": "Mr. Ditkovich"
+          }
+        ],
+        "date": "2025-10-27T11:15:00Z",
+        "plain_text": "Okay, Mr. Ditkovich. I understand. I'll make sure I'm there.",
+        "labels": [
+          "inbox",
+          "housing",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1021",
+        "references": [
+          "m-1011",
+          "m-1012",
+          "m-1021"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "R&D Simulation Review (Stabilizers)",
+    "labels": [
+      "inbox",
+      "mentor"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1023",
+        "from": {
+          "email": "tony@starkindustries.com",
+          "name": "Tony Stark"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-28T14:30:00Z",
+        "plain_text": "Kid,\n\nI just ran your fluid dynamics simulations for the Mark III suit's new boot stabilizers. The baseline model is solid; you've got a good grasp of the primary thrust vectors. That's the good news.\n\nThe bad news is you completely forgot to account for variable atmospheric density during high-velocity ascent, and your heat coefficient for reentry friction is off by a factor of ten. If I'd actually built this, the boots would have slagged themselves before hitting 80,000 feet.\n\nI've attached my corrected equations. I need you to re-run the full simulation, integrate the new thermal stress models, and have a 50-page report on my desk by our 1-on-1 this Friday at 3:00 PM. \n\nAs your mentor, I'm not here to coddle you. You have the brains for this. Start using all of it.\n\n- T.S.",
+        "labels": [
+          "inbox",
+          "mentor"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1024",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "tony@starkindustries.com",
+            "name": "Tony Stark"
+          }
+        ],
+        "date": "2025-10-28T14:45:00Z",
+        "plain_text": "Mr. Stark, I see it now. I can't believe I missed the heat coefficient. Thank you. I'll get the revised sims and report to you by Friday.",
+        "labels": [
+          "inbox",
+          "mentor",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1023",
+        "references": [
+          "m-1023"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "DOCKS. NOW. SOME OCTOPUS GUY.",
+    "labels": [
+      "inbox",
+      "work"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1025",
+        "from": {
+          "email": "jjj@dailybugle.net",
+          "name": "J. Jonah Jameson"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-28T17:00:00Z",
+        "plain_text": "PARKER!\n\nStop whatever useless thing you're doing. The police scanner is blowing up. Some crackpot with giant metal arms is tearing up Pier 40. They're calling him 'Doctor Octopus' or some nonsense.\n\nI want pictures! I want pictures of him, I want pictures of the destruction, and I want pictures of SPIDER-MAN! Make them look good! Show this 'Doc Ock' guy as the menace he is.\n\nI'm your boss, Parker. I want those photos on my desk before the 8 PM deadline, or you're fired!\n\nGET TO IT!",
+        "labels": [
+          "inbox",
+          "work"
+        ],
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "subject": "Everything okay?",
+    "labels": [
+      "inbox",
+      "family"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1026",
+        "from": {
+          "email": "ben@parkerfamily.org",
+          "name": "Ben Parker"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-28T18:00:00Z",
+        "plain_text": "Hey Pete.\n\nSaw you running out of the house this morning, looked like you had the weight of the world on your shoulders. You didn't even grab breakfast.\n\nJust wanted to make sure everything's alright. I know you're juggling a lot with ESU and the Stark internship, but don't forget to take a breath once in a while. Your aunt and I worry.\n\nLet me know if you need to talk. That's what your uncle is for.\n\n- Ben",
+        "labels": [
+          "inbox",
+          "family"
+        ],
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "subject": "DUDE. New Emperor Minifig.",
+    "labels": [
+      "inbox"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1027",
+        "from": {
+          "email": "ned@midtown.edu",
+          "name": "Ned Leeds"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-29T16:20:00Z",
+        "plain_text": "PETER.\n\nYOU HAVE TO SEE THIS. The new LEGO 'Death Star Throne Room' set just leaked and the new Palpatine minifig is incredible. It's not the old one. This one has the new articulated hood piece, a fabric cloak, AND two-sided 'Sith eyes' head print. Plus it comes with the blue force lightning pieces, not the basic white ones.\n\nI'm totally saving up for it. We could build it at my place. My mom got new snacks.\n\nALSO... did you finish the physics homework? I'm completely stuck on question 3. The one about the vector fields and the line integral. I've tried parameterizing it three times and my answer just looks wrong. Are you supposed to use Green's theorem? Help!\n\n-Ned",
+        "labels": [
+          "inbox"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1028",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "ned@midtown.edu",
+            "name": "Ned Leeds"
+          }
+        ],
+        "date": "2025-10-29T16:30:00Z",
+        "plain_text": "WHOA. Fabric cloak?? Okay, we're getting that. Don't buy it without me!\n\nAnd yeah, you're on the right track for the physics. You have to use Green's theorem. The vector field is conservative, so the line integral is path-independent. You're probably trying to solve it with a direct integral, which is way too hard.\n\nJust set up the partial derivatives. I'll show you at lunch tomorrow. It's super easy once you see it.",
+        "labels": [
+          "inbox",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1027",
+        "references": [
+          "m-1027"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Quick question",
+    "labels": [
+      "inbox",
+      "family"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1029",
+        "from": {
+          "email": "may@parkerfamily.org",
+          "name": "May Parker"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-29T17:00:00Z",
+        "plain_text": "Hi sweetie. Can you please pick up milk (2%!) and a dozen eggs on your way home tonight? I'm making wheatcakes for breakfast tomorrow. Love you!",
+        "labels": [
+          "inbox",
+          "family"
+        ],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-1030",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "may@parkerfamily.org",
+            "name": "May Parker"
+          }
+        ],
+        "date": "2025-10-29T17:01:00Z",
+        "plain_text": "Sure thing, Aunt May! No problem. See you tonight. Love you too!",
+        "labels": [
+          "inbox",
+          "family",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1029",
+        "references": [
+          "m-1029"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "NOISE",
+    "labels": [
+      "inbox",
+      "housing"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1031",
+        "from": {
+          "email": "ditkovich@queensrent.com",
+          "name": "Mr. Ditkovich"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T07:15:00Z",
+        "plain_text": "There were complaints of loud crashing from your room last night. 2 AM. This is not a party house. I am your landlord, I am not your parent. Be quiet after 10 PM. You pay rent for apartment, not for breaking walls.",
+        "labels": [
+          "inbox",
+          "housing"
+        ],
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "subject": "PARADE. I HATE PARADES.",
+    "labels": [
+      "inbox",
+      "work"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1032",
+        "from": {
+          "email": "jjj@dailybugle.net",
+          "name": "J. Jonah Jameson"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T09:00:00Z",
+        "plain_text": "Parker,\n\nThere's some Thanksgiving Day parade planning event at City Hall today at 1:00 PM. They're previewing the giant balloons. Go take pictures of them. Make them look stupid. I want something for a 'Wasting Taxpayer Money' editorial.\n\nI'm your boss, not your friend. I want those photos on my desk, in my system, by 4:00 PM. End of story.",
+        "labels": [
+          "inbox",
+          "work"
+        ],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-1033",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "jjj@dailybugle.net",
+            "name": "J. Jonah Jameson"
+          }
+        ],
+        "date": "2025-10-30T09:02:00Z",
+        "plain_text": "Got it, Mr. Jameson. I'll head there after my morning class.",
+        "labels": [
+          "inbox",
+          "work",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1032",
+        "references": [
+          "m-1032"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Groceries?",
+    "labels": [
+      "inbox",
+      "family"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1034",
+        "from": {
+          "email": "may@parkerfamily.org",
+          "name": "May Parker"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T15:00:00Z",
+        "plain_text": "Hi Peter, can you please pick up all-purpose flour and two sticks of butter on your way home? Your uncle Ben and I are trying a new casserole recipe tonight and we're missing those. Let me know if you can't!",
+        "labels": [
+          "inbox",
+          "family"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1035",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "may@parkerfamily.org",
+            "name": "May Parker"
+          }
+        ],
+        "date": "2025-10-30T15:10:00Z",
+        "plain_text": "No problem, Aunt May. I'm leaving ESU now, I'll grab them on the way home. See you in a bit!",
+        "labels": [
+          "inbox",
+          "family",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1034",
+        "references": [
+          "m-1034"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Transport for Friday",
+    "labels": [
+      "inbox",
+      "mentor"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1036",
+        "from": {
+          "email": "happy@starkindustries.com",
+          "name": "Happy Hogan"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T16:30:00Z",
+        "plain_text": "Kid -\n\nTony wants you at the upstate facility on Friday, not the Tower. A car will pick you up from your apartment at 8:00 AM sharp. Don't be late.\n\nHe said to bring your full simulation notes from the stabilizer review. He's your mentor, he's not your chauffeur, so be ready when the car gets there. Don't make me wait.",
+        "labels": [
+          "inbox",
+          "mentor"
+        ],
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "subject": "Rehearsal tix!",
+    "labels": [
+      "inbox",
+      "event"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1037",
+        "from": {
+          "email": "mj@broadway.nyc",
+          "name": "Mary Jane Watson"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T17:00:00Z",
+        "plain_text": "Hey! So I got you that +1 for the final dress rehearsal on Friday night. 8 PM showtime, but you *have* to be at the stage door on 45th street by 7:30 PM so I can get you in. Your name will be on the list.\n\nCan you make it? It would mean a lot to see you there. Let me know, Tiger!",
+        "labels": [
+          "inbox",
+          "event"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1038",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "mj@broadway.nyc",
+            "name": "Mary Jane Watson"
+          }
+        ],
+        "date": "2025-10-30T17:05:00Z",
+        "plain_text": "Wow, MJ, that's amazing! Thank you! I wouldn't miss it for the world. 7:30 at the stage door. Got it! Break a leg!",
+        "labels": [
+          "inbox",
+          "event",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1037",
+        "references": [
+          "m-1037"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "MIDTERM. PANIC. HELP.",
+    "labels": [
+      "inbox",
+      "school"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1039",
+        "from": {
+          "email": "ned@midtown.edu",
+          "name": "Ned Leeds"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-31T10:00:00Z",
+        "plain_text": "PETER.\n\nThe Advanced Physics midterm is MONDAY. I am officially panicking. I'm staring at the practice exam and I've completely forgotten how to do wave-particle duality calculations. And the entire chapter on quantum entanglement? It's just static in my brain. I'm also 100% stuck on the problem about the muon decaying in the magnetic field. Do you use the Lorentz transformation or is it just a right-hand-rule thing?\n\nAre you free to study this weekend AT ALL? I'm dying. We could hit the ESU library, or just come over to my place. My mom bought those little pizzas you like.\n\nPLEASE. I'm desperate.",
+        "labels": [
+          "inbox",
+          "school"
+        ],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-1040",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "ned@midtown.edu",
+            "name": "Ned Leeds"
+          }
+        ],
+        "date": "2025-10-31T10:30:00Z",
+        "plain_text": "Hey, relax! It's okay. Yeah, definitely. I need to review the vector calc and entanglement stuff anyway. The muon one is a Lorentz transformation first, *then* the right-hand-rule for the vector.\n\nHow about Saturday afternoon at the library? Say, 1 PM? We can go back to your place for pizza after.",
+        "labels": [
+          "inbox",
+          "school",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1039",
+        "references": [
+          "m-1039"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Building Maintenance Notice - Tuesday 10/28",
+    "labels": [
+      "inbox",
+      "housing"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1021",
+        "from": {
+          "email": "ditkovich@queensrent.com",
+          "name": "Mr. Ditkovich"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-27T11:00:00Z",
+        "plain_text": "No. This is not my responsibility.\n\nI am your landlord, not your secretary. You signed the lease agreement. You must be present during the maintenance window from 10:00 AM to 12:00 PM tomorrow, October 28.\n\nIf the plumber cannot enter because you are not there, you will be charged the $75 rescheduling fee. I have other buildings. Do not ask me to hold key again. This is final.",
+        "labels": [
+          "inbox",
+          "housing"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1012",
+        "references": [
+          "m-1011",
+          "m-1012"
+        ]
+      },
+      {
+        "msg_ext_id": "m-1022",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "ditkovich@queensrent.com",
+            "name": "Mr. Ditkovich"
+          }
+        ],
+        "date": "2025-10-27T11:15:00Z",
+        "plain_text": "Okay, Mr. Ditkovich. I understand. I'll make sure I'm there.",
+        "labels": [
+          "inbox",
+          "housing",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1021",
+        "references": [
+          "m-1011",
+          "m-1012",
+          "m-1021"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "R&D Simulation Review (Stabilizers)",
+    "labels": [
+      "inbox",
+      "mentor"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1023",
+        "from": {
+          "email": "tony@starkindustries.com",
+          "name": "Tony Stark"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-28T14:30:00Z",
+        "plain_text": "Kid,\n\nI just ran your fluid dynamics simulations for the Mark III suit's new boot stabilizers. The baseline model is solid; you've got a good grasp of the primary thrust vectors. That's the good news.\n\nThe bad news is you completely forgot to account for variable atmospheric density during high-velocity ascent, and your heat coefficient for reentry friction is off by a factor of ten. If I'd actually built this, the boots would have slagged themselves before hitting 80,000 feet.\n\nI've attached my corrected equations. I need you to re-run the full simulation, integrate the new thermal stress models, and have a 50-page report on my desk by our 1-on-1 this Friday at 3:00 PM. \n\nAs your mentor, I'm not here to coddle you. You have the brains for this. Start using all of it.\n\n- T.S.",
+        "labels": [
+          "inbox",
+          "mentor"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1024",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "tony@starkindustries.com",
+            "name": "Tony Stark"
+          }
+        ],
+        "date": "2025-10-28T14:45:00Z",
+        "plain_text": "Mr. Stark, I see it now. I can't believe I missed the heat coefficient. Thank you. I'll get the revised sims and report to you by Friday.",
+        "labels": [
+          "inbox",
+          "mentor",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1023",
+        "references": [
+          "m-1023"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "DOCKS. NOW. SOME OCTOPUS GUY.",
+    "labels": [
+      "inbox",
+      "work"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1025",
+        "from": {
+          "email": "jjj@dailybugle.net",
+          "name": "J. Jonah Jameson"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-28T17:00:00Z",
+        "plain_text": "PARKER!\n\nStop whatever useless thing you're doing. The police scanner is blowing up. Some crackpot with giant metal arms is tearing up Pier 40. They're calling him 'Doctor Octopus' or some nonsense.\n\nI want pictures! I want pictures of him, I want pictures of the destruction, and I want pictures of SPIDER-MAN! Make them look good! Show this 'Doc Ock' guy as the menace he is.\n\nI'm your boss, Parker. I want those photos on my desk before the 8 PM deadline, or you're fired!\n\nGET TO IT!",
+        "labels": [
+          "inbox",
+          "work"
+        ],
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "subject": "Everything okay?",
+    "labels": [
+      "inbox",
+      "family"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1026",
+        "from": {
+          "email": "ben@parkerfamily.org",
+          "name": "Ben Parker"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-28T18:00:00Z",
+        "plain_text": "Hey Pete.\n\nSaw you running out of the house this morning, looked like you had the weight of the world on your shoulders. You didn't even grab breakfast.\n\nJust wanted to make sure everything's alright. I know you're juggling a lot with ESU and the Stark internship, but don't forget to take a breath once in a while. Your aunt and I worry.\n\nLet me know if you need to talk. That's what your uncle is for.\n\n- Ben",
+        "labels": [
+          "inbox",
+          "family"
+        ],
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "subject": "DUDE. New Emperor Minifig.",
+    "labels": [
+      "inbox"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1027",
+        "from": {
+          "email": "ned@midtown.edu",
+          "name": "Ned Leeds"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-29T16:20:00Z",
+        "plain_text": "PETER.\n\nYOU HAVE TO SEE THIS. The new LEGO 'Death Star Throne Room' set just leaked and the new Palpatine minifig is incredible. It's not the old one. This one has the new articulated hood piece, a fabric cloak, AND two-sided 'Sith eyes' head print. Plus it comes with the blue force lightning pieces, not the basic white ones.\n\nI'm totally saving up for it. We could build it at my place. My mom got new snacks.\n\nALSO... did you finish the physics homework? I'm completely stuck on question 3. The one about the vector fields and the line integral. I've tried parameterizing it three times and my answer just looks wrong. Are you supposed to use Green's theorem? Help!\n\n-Ned",
+        "labels": [
+          "inbox"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1028",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "ned@midtown.edu",
+            "name": "Ned Leeds"
+          }
+        ],
+        "date": "2025-10-29T16:30:00Z",
+        "plain_text": "WHOA. Fabric cloak?? Okay, we're getting that. Don't buy it without me!\n\nAnd yeah, you're on the right track for the physics. You have to use Green's theorem. The vector field is conservative, so the line integral is path-independent. You're probably trying to solve it with a direct integral, which is way too hard.\n\nJust set up the partial derivatives. I'll show you at lunch tomorrow. It's super easy once you see it.",
+        "labels": [
+          "inbox",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1027",
+        "references": [
+          "m-1027"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Quick question",
+    "labels": [
+      "inbox",
+      "family"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1029",
+        "from": {
+          "email": "may@parkerfamily.org",
+          "name": "May Parker"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-29T17:00:00Z",
+        "plain_text": "Hi sweetie. Can you please pick up milk (2%!) and a dozen eggs on your way home tonight? I'm making wheatcakes for breakfast tomorrow. Love you!",
+        "labels": [
+          "inbox",
+          "family"
+        ],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-1030",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "may@parkerfamily.org",
+            "name": "May Parker"
+          }
+        ],
+        "date": "2025-10-29T17:01:00Z",
+        "plain_text": "Sure thing, Aunt May! No problem. See you tonight. Love you too!",
+        "labels": [
+          "inbox",
+          "family",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1029",
+        "references": [
+          "m-1029"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "NOISE",
+    "labels": [
+      "inbox",
+      "housing"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1031",
+        "from": {
+          "email": "ditkovich@queensrent.com",
+          "name": "Mr. Ditkovich"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T07:15:00Z",
+        "plain_text": "There were complaints of loud crashing from your room last night. 2 AM. This is not a party house. I am your landlord, I am not your parent. Be quiet after 10 PM. You pay rent for apartment, not for breaking walls.",
+        "labels": [
+          "inbox",
+          "housing"
+        ],
+        "is_read": false
+      }
+    ]
+  },
+  {
+    "subject": "PARADE. I HATE PARADES.",
+    "labels": [
+      "inbox",
+      "work"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1032",
+        "from": {
+          "email": "jjj@dailybugle.net",
+          "name": "J. Jonah Jameson"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T09:00:00Z",
+        "plain_text": "Parker,\n\nThere's some Thanksgiving Day parade planning event at City Hall today at 1:00 PM. They're previewing the giant balloons. Go take pictures of them. Make them look stupid. I want something for a 'Wasting Taxpayer Money' editorial.\n\nI'm your boss, not your friend. I want those photos on my desk, in my system, by 4:00 PM. End of story.",
+        "labels": [
+          "inbox",
+          "work"
+        ],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-1033",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "jjj@dailybugle.net",
+            "name": "J. Jonah Jameson"
+          }
+        ],
+        "date": "2025-10-30T09:02:00Z",
+        "plain_text": "Got it, Mr. Jameson. I'll head there after my morning class.",
+        "labels": [
+          "inbox",
+          "work",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1032",
+        "references": [
+          "m-1032"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Groceries?",
+    "labels": [
+      "inbox",
+      "family"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1034",
+        "from": {
+          "email": "may@parkerfamily.org",
+          "name": "May Parker"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T15:00:00Z",
+        "plain_text": "Hi Peter, can you please pick up all-purpose flour and two sticks of butter on your way home? Your uncle Ben and I are trying a new casserole recipe tonight and we're missing those. Let me know if you can't!",
+        "labels": [
+          "inbox",
+          "family"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1035",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "may@parkerfamily.org",
+            "name": "May Parker"
+          }
+        ],
+        "date": "2025-10-30T15:10:00Z",
+        "plain_text": "No problem, Aunt May. I'm leaving ESU now, I'll grab them on the way home. See you in a bit!",
+        "labels": [
+          "inbox",
+          "family",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1034",
+        "references": [
+          "m-1034"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Transport for Friday",
+    "labels": [
+      "inbox",
+      "mentor"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1036",
+        "from": {
+          "email": "happy@starkindustries.com",
+          "name": "Happy Hogan"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T16:30:00Z",
+        "plain_text": "Kid -\n\nTony wants you at the upstate facility on Friday, not the Tower. A car will pick you up from your apartment at 8:00 AM sharp. Don't be late.\n\nHe said to bring your full simulation notes from the stabilizer review. He's your mentor, he's not your chauffeur, so be ready when the car gets there. Don't make me wait.",
+        "labels": [
+          "inbox",
+          "mentor"
+        ],
+        "is_read": true
+      }
+    ]
+  },
+  {
+    "subject": "Rehearsal tix!",
+    "labels": [
+      "inbox",
+      "event"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1037",
+        "from": {
+          "email": "mj@broadway.nyc",
+          "name": "Mary Jane Watson"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-30T17:00:00Z",
+        "plain_text": "Hey! So I got you that +1 for the final dress rehearsal on Friday night. 8 PM showtime, but you *have* to be at the stage door on 45th street by 7:30 PM so I can get you in. Your name will be on the list.\n\nCan you make it? It would mean a lot to see you there. Let me know, Tiger!",
+        "labels": [
+          "inbox",
+          "event"
+        ],
+        "is_read": false
+      },
+      {
+        "msg_ext_id": "m-1038",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "mj@broadway.nyc",
+            "name": "Mary Jane Watson"
+          }
+        ],
+        "date": "2025-10-30T17:05:00Z",
+        "plain_text": "Wow, MJ, that's amazing! Thank you! I wouldn't miss it for the world. 7:30 at the stage door. Got it! Break a leg!",
+        "labels": [
+          "inbox",
+          "event",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1037",
+        "references": [
+          "m-1037"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "MIDTERM. PANIC. HELP.",
+    "labels": [
+      "inbox",
+      "school"
+    ],
+    "messages": [
+      {
+        "msg_ext_id": "m-1039",
+        "from": {
+          "email": "ned@midtown.edu",
+          "name": "Ned Leeds"
+        },
+        "to": [
+          {
+            "email": "you@example.com",
+            "name": "You"
+          }
+        ],
+        "date": "2025-10-31T10:00:00Z",
+        "plain_text": "PETER.\n\nThe Advanced Physics midterm is MONDAY. I am officially panicking. I'm staring at the practice exam and I've completely forgotten how to do wave-particle duality calculations. And the entire chapter on quantum entanglement? It's just static in my brain. I'm also 100% stuck on the problem about the muon decaying in the magnetic field. Do you use the Lorentz transformation or is it just a right-hand-rule thing?\n\nAre you free to study this weekend AT ALL? I'm dying. We could hit the ESU library, or just come over to my place. My mom bought those little pizzas you like.\n\nPLEASE. I'm desperate.",
+        "labels": [
+          "inbox",
+          "school"
+        ],
+        "is_read": true
+      },
+      {
+        "msg_ext_id": "m-1040",
+        "from": {
+          "email": "you@example.com",
+          "name": "You"
+        },
+        "to": [
+          {
+            "email": "ned@midtown.edu",
+            "name": "Ned Leeds"
+          }
+        ],
+        "date": "2025-10-31T10:30:00Z",
+        "plain_text": "Hey, relax! It's okay. Yeah, definitely. I need to review the vector calc and entanglement stuff anyway. The muon one is a Lorentz transformation first, *then* the right-hand-rule for the vector.\n\nHow about Saturday afternoon at the library? Say, 1 PM? We can go back to your place for pizza after.",
+        "labels": [
+          "inbox",
+          "school",
+          "sent"
+        ],
+        "is_read": true,
+        "in_reply_to": "m-1039",
+        "references": [
+          "m-1039"
+        ]
+      }
+    ]
+  }
+]

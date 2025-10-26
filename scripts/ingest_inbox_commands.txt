@@ -1,0 +1,14 @@
+docker exec -it eva_postgres psql -U inbox -d inbox -c "\dt"
+
+
+docker exec -it eva_postgres psql -U inbox -d inbox -c "SELECT column_name FROM information_schema.columns WHERE table_name='messages' ORDER BY 1;"
+
+ingest 
+
+python scripts\ingest_inbox.py --user-email you@example.com --file fixtures\inbox.small.json
+
+
+sanity check 
+docker exec -it eva_postgres psql -U inbox -d inbox -c "SELECT count(*) FROM threads;"
+docker exec -it eva_postgres psql -U inbox -d inbox -c "SELECT count(*) FROM messages;"
+docker exec -it eva_postgres psql -U inbox -d inbox -c "SELECT subject, unread_count, last_message_at FROM threads;"
